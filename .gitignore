@@ -1,0 +1,28 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Airflow
+logs/
+airflow.db
+
+# Models (generated)
+models/
+*.joblib
+*.pkl
+
+# Reports (generated)
+reports/
+
+# Data
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
